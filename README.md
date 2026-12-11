@@ -18,10 +18,10 @@ Visual Studio 2026 with the **Visual Studio extension development** workload ins
 4. In the opened experimental instance: `Tools -> Show Window`.
 
     **Expected behavior**  
-    <img src="Images/unthemed-scrollbar-expected.png" width="40%" alt="Image" />
+    <img src="Images/unthemed-scrollbar-expected.png" alt="Image" />
 
     **Actual behavior**  
-    <img src="Images/unthemed-scrollbar-actual.png" width="40%" alt="Image" />
+    <img src="Images/unthemed-scrollbar-actual.png" alt="Image" />
 
 <h2>Environment</h2>
 
