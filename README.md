@@ -17,19 +17,20 @@ Visual Studio 2026 with the **Visual Studio extension development** workload ins
 3. `Debug -> Start Debugging (F5)`.
 4. In the opened experimental instance: `Tools -> Show Window`.
 
-    **Expected behavior**  
+    **Expected behavior:**  
+
     <img src="Images/unthemed-scrollbar-expected.png" alt="Image" />
 
-    **Actual behavior**  
+    **Actual behavior:**  
+
     <img src="Images/unthemed-scrollbar-actual.png" alt="Image" />
 
 <h2>Additional Information</h2>
 
+- This functionality works correctly in Visual Studio 2022.
 - This problem can be observed in Visual Studio 2026 windows. For example, in `Extensions -> Customize Menu... -> Toolbars`.
 
   <img src="Images/customize-window.png" alt="Image" />
-
-- This functionality works correctly in Visual Studio 2022.
 
 <h2>Environment</h2>
 
