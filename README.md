@@ -1,5 +1,7 @@
 # Visual Studio Report
 
+https://developercommunity.visualstudio.com/t/VS2026Regression-Scrollbars-remain-t/11194875
+
 <h2>Problem description</h2>
 
 Setting [`ImageThemingUtilities.ThemeScrollBars`](https://learn.microsoft.com/en-us/dotnet/api/microsoft.visualstudio.platformui.imagethemingutilities.themescrollbars)
